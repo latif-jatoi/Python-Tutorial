@@ -78,7 +78,7 @@ Download Python from the official website:
 
 2. Clone the repository
 
-git clone https://github.com/developer-aazar/Python-Tutorial.git
+git clone https://github.com/latif-jatoi/Python-Tutorial.git
 cd Python-Tutorial
 
 
